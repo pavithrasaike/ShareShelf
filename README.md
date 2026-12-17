@@ -330,8 +330,7 @@ Deployment uses MongoDB Atlas (database), Cloudinary (images), Render (API), and
 > | ![Dashboard](screenshot/Screenshot (1705).png) | Dashboard statistics and sections |
 > | ![Incoming request](screenshot/Screenshot (1706).png) | Incoming request with approve and reject |
 > | ![Admin Overview](screenshot/Screenshot (1713).png) | Admin overview and activity |
->
-> Once added, reference them with `![Landing page](docs/screenshots/landing.png)`.
+
 
 ---
 
