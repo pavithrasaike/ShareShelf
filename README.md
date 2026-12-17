@@ -324,12 +324,12 @@ Deployment uses MongoDB Atlas (database), Cloudinary (images), Render (API), and
 >
 > | Placeholder | What to show |
 > | --- | --- |
-> | `screenshot/Screenshot (1710).png` | Landing page hero and search |
-> | `screenshot/Screenshot (1703).png` | Explore page with filters and item cards |
-> | `screenshot/Screenshot (1704).png` | Item detail with the borrow request form |
-> | `screenshot/Screenshot (1705).png` | Dashboard statistics and sections |
-> | `screenshot/Screenshot (1706).png` | Incoming request with approve and reject |
-> | `screenshot/Screenshot (1713).png` | Admin overview and activity |
+> | (screenshot/Screenshot (1710).png)| Landing page hero and search |
+> | (screenshot/Screenshot (1703).png) | Explore page with filters and item cards |
+> | (screenshot/Screenshot (1704).png) | Item detail with the borrow request form |
+> | (screenshot/Screenshot (1705).png) | Dashboard statistics and sections |
+> | (screenshot/Screenshot (1706).png) | Incoming request with approve and reject |
+> | (screenshot/Screenshot (1713).png) | Admin overview and activity |
 >
 > Once added, reference them with `![Landing page](docs/screenshots/landing.png)`.
 
