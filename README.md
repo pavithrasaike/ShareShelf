@@ -324,7 +324,7 @@ Deployment uses MongoDB Atlas (database), Cloudinary (images), Render (API), and
 >
 > | Placeholder | What to show |
 > | --- | --- |
-> | ![Landing page](screenshot/Screenshot (1710).png)| Landing page hero and search |
+> | ([screenshot/Screenshot (1710).png](https://github.com/pavithrasaike/ShareShelf/blob/main/screenshot/Screenshot%20(1703).png))| Landing page hero and search |
 > | ![Item cards](screenshot/Screenshot (1703).png) | Explore page with filters and item cards |
 > | ![Borrow request](screenshot/Screenshot (1704).png) | Item detail with the borrow request form |
 > | ![Dashboard](screenshot/Screenshot (1705).png) | Dashboard statistics and sections |
