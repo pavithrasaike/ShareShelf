@@ -320,17 +320,23 @@ Deployment uses MongoDB Atlas (database), Cloudinary (images), Render (API), and
 
 ## Screenshots
 
-> Add real screenshots from your deployed app before submitting. Suggested captures:
->
-> | Placeholder | What to show |
-> | --- | --- |
-> | ([screenshot/Screenshot (1710).png](https://github.com/pavithrasaike/ShareShelf/blob/main/screenshot/Screenshot%20(1703).png))| Landing page hero and search |
-> | ![Item cards](screenshot/Screenshot (1703).png) | Explore page with filters and item cards |
-> | ![Borrow request](screenshot/Screenshot (1704).png) | Item detail with the borrow request form |
-> | ![Dashboard](screenshot/Screenshot (1705).png) | Dashboard statistics and sections |
-> | ![Incoming request](screenshot/Screenshot (1706).png) | Incoming request with approve and reject |
-> | ![Admin Overview](screenshot/Screenshot (1713).png) | Admin overview and activity |
+### 1. Home Page
+![ShareShelf Home Page](screenshot/home.png)
 
+### 2. Explore Items
+![Explore Items](screenshot/listings.png)
+
+### 3. Borrow Request
+![Borrow Request](screenshot/borrow-request.png)
+
+### 4. User Dashboard
+![User Dashboard](screenshot/dashboard.png)
+
+### 5. Incoming Requests
+![Incoming Requests](screenshot/incoming-requests.png)
+
+### 6. Admin Dashboard
+![Admin Dashboard](screenshot/admin.png)
 
 ---
 
