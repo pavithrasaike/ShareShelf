@@ -321,22 +321,22 @@ Deployment uses MongoDB Atlas (database), Cloudinary (images), Render (API), and
 ## Screenshots
 
 ### 1. Home Page
-![ShareShelf Home Page](screenshot/home.png)
+![ShareShelf Home Page]([screenshot/home.png](https://github.com/pavithrasaike/ShareShelf/blob/main/screenshot/Screenshot%20(1703).png))
 
 ### 2. Explore Items
-![Explore Items](screenshot/listings.png)
+![Explore Items](screenshot/Screenshot(1703).png)
 
-### 3. Borrow Request
-![Borrow Request](screenshot/borrow-request.png)
+### 3. Lend System
+![Borrow Request](screenshot/Screenshot(1704).png)
 
 ### 4. User Dashboard
-![User Dashboard](screenshot/dashboard.png)
+![User Dashboard](screenshot/Screenshot(1705).png)
 
 ### 5. Incoming Requests
-![Incoming Requests](screenshot/incoming-requests.png)
+![Incoming Requests](screenshot/Screenshot(1706).png)
 
 ### 6. Admin Dashboard
-![Admin Dashboard](screenshot/admin.png)
+![Admin Dashboard](screenshot/Screenshot(1713).png)
 
 ---
 
