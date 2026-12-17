@@ -321,23 +321,22 @@ Deployment uses MongoDB Atlas (database), Cloudinary (images), Render (API), and
 ## Screenshots
 
 ### 1. Home Page
-![ShareShelf Home Page]([screenshot/home.png](https://github.com/pavithrasaike/ShareShelf/blob/main/screenshot/Screenshot%20(1703).png))
+![ShareShelf Home Page](https://raw.githubusercontent.com/pavithrasaike/ShareShelf/main/screenshot/Screenshot%20%281710%29.png)
 
 ### 2. Explore Items
-![Explore Items](screenshot/Screenshot(1703).png)
+![Explore Items](https://raw.githubusercontent.com/pavithrasaike/ShareShelf/main/screenshot/Screenshot%20%281703%29.png)
 
 ### 3. Lend System
-![Borrow Request](screenshot/Screenshot(1704).png)
+![Borrow Request](https://raw.githubusercontent.com/pavithrasaike/ShareShelf/main/screenshot/Screenshot%20%281704%29.png)
 
 ### 4. User Dashboard
-![User Dashboard](screenshot/Screenshot(1705).png)
+![User Dashboard](https://raw.githubusercontent.com/pavithrasaike/ShareShelf/main/screenshot/Screenshot%20%281705%29.png)
 
 ### 5. Incoming Requests
-![Incoming Requests](screenshot/Screenshot(1706).png)
+![Incoming Requests](https://raw.githubusercontent.com/pavithrasaike/ShareShelf/main/screenshot/Screenshot%20%281706%29.png)
 
 ### 6. Admin Dashboard
-![Admin Dashboard](screenshot/Screenshot(1713).png)
-
+![Admin Dashboard](https://raw.githubusercontent.com/pavithrasaike/ShareShelf/main/screenshot/Screenshot%20%281713%29.png)
 ---
 
 ## Known limitations
